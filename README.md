@@ -24,8 +24,6 @@ Differences between configurations were predictable. Within the same configurati
 - [Function-preserving growth](growth/grow.py). A four-layer Transformer expanded its feedforward layers using gradient information. The six-seed [comparison](growth/summary.csv) showed no clear advantage over matched expansion controls.
 - [Learning curves by statistical order](NTP-各阶统计学习曲线.pdf) and the [underlying table](NTP-学习曲线.csv) track next-token gains at different context lengths.
 
-The separate [predictive spectrum study](https://github.com/megaknight114/predictive-spectrum-scaling-private) examines the data operator. Access requires permission.
-
 Each directory contains selected research code and results. Run individual scripts in their own subdirectory. The original corpora, machine-specific text preparation environment, per-run arrays and model checkpoints are omitted. These experiments do not establish scaling to large models.
 
 ## Check the archive
